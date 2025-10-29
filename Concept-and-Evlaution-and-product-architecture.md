@@ -1,21 +1,106 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-Task 2 : Write Pugh chart for the 5 alternative designs shown in figures |  
--- | --
-Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
-Standard parts | 8 | 0 | (+) | 0 | Datum | (+)
-Ease of use | 9 | (-) | (-) | (-) | Datum | 0
-Portability | 9 | (+) | (-) | (+) | Datum | (-)
-Aesthetic | 7 | (-) | (-) | (-) | Datum | (+)
-Cost | 8 | (-) | (-) | (-) | Datum | (-)
-Score(+) |   | 9 | 8 | 8 | 0 | 15
-Score (-) |   | 24 | 26 | 24 | 0 | 17
-Total |   | -15 | -18 | -16 | 0 | -2
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pugh Chart</title>
+</head>
+<body style="font-family: Arial, sans-serif;">
 
-<!--EndFragment-->
+<h3 style="color: orange; text-align: center;">
+Task 2 : Write Pugh chart for the 5 alternative designs shown in figures
+</h3>
+
+<table style="border-collapse: collapse; width: 80%; margin: 0 auto; text-align: center; font-size: 14px;">
+  <tr style="background-color: #dfe6f0; font-weight: bold; border: 1px solid #000;">
+    <th style="border: 1px solid #000; padding: 6px;">Design Objectives</th>
+    <th style="border: 1px solid #000; padding: 6px;">Weights</th>
+    <th style="border: 1px solid #000; padding: 6px;">Design 1</th>
+    <th style="border: 1px solid #000; padding: 6px;">Design 2</th>
+    <th style="border: 1px solid #000; padding: 6px;">Design 3</th>
+    <th style="border: 1px solid #000; padding: 6px;">Design 4</th>
+    <th style="border: 1px solid #000; padding: 6px;">Design 5</th>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 6px;">Standard parts</td>
+    <td style="border: 1px solid #000; padding: 6px;">8</td>
+    <td style="border: 1px solid #000;">0</td>
+    <td style="border: 1px solid #000;">(+)</td>
+    <td style="border: 1px solid #000;">0</td>
+    <td style="border: 1px solid #000;">Datum</td>
+    <td style="border: 1px solid #000;">(+)</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 6px;">Ease of use</td>
+    <td style="border: 1px solid #000; padding: 6px;">9</td>
+    <td style="border: 1px solid #000;">(-)</td>
+    <td style="border: 1px solid #000;">(0)</td>
+    <td style="border: 1px solid #000;">(0)</td>
+    <td style="border: 1px solid #000;">Datum</td>
+    <td style="border: 1px solid #000;">(0)</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 6px;">Portability</td>
+    <td style="border: 1px solid #000; padding: 6px;">9</td>
+    <td style="border: 1px solid #000;">(+)</td>
+    <td style="border: 1px solid #000;">(-)</td>
+    <td style="border: 1px solid #000;">(+)</td>
+    <td style="border: 1px solid #000;">Datum</td>
+    <td style="border: 1px solid #000;">(-)</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 6px;">Aesthetic</td>
+    <td style="border: 1px solid #000; padding: 6px;">7</td>
+    <td style="border: 1px solid #000;">(0)</td>
+    <td style="border: 1px solid #000;">(+)</td>
+    <td style="border: 1px solid #000;">(-)</td>
+    <td style="border: 1px solid #000;">Datum</td>
+    <td style="border: 1px solid #000;">(0)</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 6px;">Cost</td>
+    <td style="border: 1px solid #000; padding: 6px;">8</td>
+    <td style="border: 1px solid #000;">(-)</td>
+    <td style="border: 1px solid #000;">(-)</td>
+    <td style="border: 1px solid #000;">(-)</td>
+    <td style="border: 1px solid #000;">Datum</td>
+    <td style="border: 1px solid #000;">(-)</td>
+  </tr>
+
+  <tr style="background-color: #c8e6c9; font-weight: bold;">
+    <td style="border: 1px solid #000; padding: 6px;">Score(+)</td>
+    <td style="border: 1px solid #000;"></td>
+    <td style="border: 1px solid #000;">9</td>
+    <td style="border: 1px solid #000;">8</td>
+    <td style="border: 1px solid #000;">8</td>
+    <td style="border: 1px solid #000;">0</td>
+    <td style="border: 1px solid #000;">15</td>
+  </tr>
+
+  <tr style="background-color: #c8e6c9; font-weight: bold;">
+    <td style="border: 1px solid #000; padding: 6px;">Score(-)</td>
+    <td style="border: 1px solid #000;"></td>
+    <td style="border: 1px solid #000;">24</td>
+    <td style="border: 1px solid #000;">26</td>
+    <td style="border: 1px solid #000;">24</td>
+    <td style="border: 1px solid #000;">0</td>
+    <td style="border: 1px solid #000;">17</td>
+  </tr>
+
+  <tr style="background-color: #f8d7da; font-weight: bold;">
+    <td style="border: 1px solid #000; padding: 6px;">Total</td>
+    <td style="border: 1px solid #000;"></td>
+    <td style="border: 1px solid #000;">-15</td>
+    <td style="border: 1px solid #000;">-18</td>
+    <td style="border: 1px solid #000;">-16</td>
+    <td style="border: 1px solid #000;">0</td>
+    <td style="border: 1px solid #000;">-2</td>
+  </tr>
+</table>
+
 </body>
 </html>
-# Function Clustering
-<img width="1152" height="896" alt="image" src="https://github.com/user-attachments/assets/bcbba15f-fe5d-45ed-bc30-23b5884fb60a" />
-
