@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Pugh Chart</title>
+<title>
+</title>
 </head>
 <body style="font-family: Arial, sans-serif;">
 
