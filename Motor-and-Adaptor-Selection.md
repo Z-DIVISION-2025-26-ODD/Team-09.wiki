@@ -1,3 +1,27 @@
 ## MOTOR SIZING CALCULATIONS
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/47dc5740-35cf-4a23-9df4-4d0d446f5c7e" />
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7e744a0b-4af9-4ab6-bf99-e2d54a2d5fe8" />
+# Motor Calculations
+
+## Stepper Motor Dimensions
+- **Motor body**: 40 mm × 40 mm
+- **Shaft diameter**: ~5 mm
+- **Shaft length**: ~25 mm
+- **Mounting plate thickness**: 5 mm
+
+---
+
+## Motor Type
+- **Stepper motor**
+- Step angle options: **1.8°** or **0.9°**
+
+---
+
+## Typical Motor Rating
+- **Voltage (coil)**: 2.8 – 3.2 V
+- **Current per phase**: 1.5 – 2.0 A
+- **Power**: 8 – 12 W
+
+---
+
+## Power Calculation (Example)
+
+To compute estimated electrical
